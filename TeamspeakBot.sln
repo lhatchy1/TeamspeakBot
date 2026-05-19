@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TeamspeakBot.Web", "TeamspeakBot.Web\TeamspeakBot.Web.csproj", "{82953873-772A-4A44-B212-8C6BB1B81091}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TeamspeakBot.Core", "TeamspeakBot.Core\TeamspeakBot.Core.csproj", "{E053EEA8-69B2-4F62-970D-9C69D6498C29}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TeamspeakBot.TsAudioBot", "TeamspeakBot.TsAudioBot\TeamspeakBot.TsAudioBot.csproj", "{B5501CA9-8CBA-466C-B95D-3B3ED8AE2545}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TeamspeakBot.Tests", "TeamspeakBot.Tests\TeamspeakBot.Tests.csproj", "{1E11BC1A-DC8F-4E9D-B08E-8DB18465A7A5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{82953873-772A-4A44-B212-8C6BB1B81091}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82953873-772A-4A44-B212-8C6BB1B81091}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82953873-772A-4A44-B212-8C6BB1B81091}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82953873-772A-4A44-B212-8C6BB1B81091}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E053EEA8-69B2-4F62-970D-9C69D6498C29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E053EEA8-69B2-4F62-970D-9C69D6498C29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E053EEA8-69B2-4F62-970D-9C69D6498C29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E053EEA8-69B2-4F62-970D-9C69D6498C29}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5501CA9-8CBA-466C-B95D-3B3ED8AE2545}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5501CA9-8CBA-466C-B95D-3B3ED8AE2545}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5501CA9-8CBA-466C-B95D-3B3ED8AE2545}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5501CA9-8CBA-466C-B95D-3B3ED8AE2545}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E11BC1A-DC8F-4E9D-B08E-8DB18465A7A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E11BC1A-DC8F-4E9D-B08E-8DB18465A7A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E11BC1A-DC8F-4E9D-B08E-8DB18465A7A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E11BC1A-DC8F-4E9D-B08E-8DB18465A7A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
